@@ -19,12 +19,14 @@ export interface AppSettings {
   currency: string;
   theme: 'light' | 'dark' | 'system';
   userName: string;
+  fontSize?: 'sm' | 'base' | 'lg';
 }
 
 const DEFAULT_SETTINGS: AppSettings = {
   currency: '₹',
   theme: 'dark',
   userName: 'Priyansh Patel',
+  fontSize: 'base',
 };
 
 // Simple event bus for reactive UI updates
@@ -214,7 +216,7 @@ export const StorageService = {
   // Settings
   getSettings: (): AppSettings => {
     const settings = getItem<AppSettings>(STORAGE_KEYS.SETTINGS, DEFAULT_SETTINGS);
-    return { ...settings, currency: '₹' };
+    return { ...settings, currency: '₹', fontSize: settings.fontSize || 'base' };
   },
 
   saveSettings: (settings: Partial<AppSettings>): void => {

@@ -66,14 +66,15 @@ export const App: React.FC = () => {
     return () => unsubscribe();
   }, []);
 
-  // Sync theme with DOM
+  // Sync theme and font size scaling with DOM
   useEffect(() => {
     if (settings.theme === 'dark') {
       document.documentElement.classList.add('dark');
     } else {
       document.documentElement.classList.remove('dark');
     }
-  }, [settings.theme]);
+    document.documentElement.setAttribute('data-font-size', settings.fontSize || 'base');
+  }, [settings.theme, settings.fontSize]);
 
   // Existing unique projects
   const existingProjects = useMemo(() => {
