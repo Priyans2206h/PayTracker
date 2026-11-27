@@ -105,20 +105,20 @@ export const TransactionList: React.FC<TransactionListProps> = ({
               {/* Transaction Main Details */}
               <div className="min-w-0 flex-1">
                 {/* Top Line: To Whom + Date */}
-                <div className="flex flex-wrap items-center gap-2 mb-1">
+                <div className="flex flex-wrap items-center gap-2 mb-1.5">
                   <span 
                     onClick={() => onSelectPayee(tx.payeeId)}
-                    className="font-extrabold text-sm sm:text-base text-slate-900 dark:text-white hover:text-indigo-600 dark:hover:text-indigo-400 cursor-pointer transition-colors"
+                    className="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white hover:text-indigo-600 dark:hover:text-indigo-400 cursor-pointer transition-colors"
                   >
                     {tx.payeeName}
                   </span>
 
-                  <span className="text-[11px] text-slate-400 font-medium">
+                  <span className="text-xs text-slate-400 dark:text-slate-500 font-medium">
                     • {formatRelativeDate(tx.date)} {tx.time && `at ${tx.time}`}
                   </span>
 
                   {/* Status Badge */}
-                  <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                  <span className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider ${
                     tx.status === 'completed'
                       ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800'
                       : 'bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-400 border border-amber-200 dark:border-amber-800'
@@ -129,7 +129,7 @@ export const TransactionList: React.FC<TransactionListProps> = ({
 
                 {/* Second Line: WHY / PURPOSE (The Core Focus!) */}
                 <div className="flex items-baseline gap-2 mb-2">
-                  <span className="text-xs font-semibold text-slate-800 dark:text-slate-200">
+                  <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">
                     {tx.why}
                   </span>
                 </div>
@@ -182,10 +182,10 @@ export const TransactionList: React.FC<TransactionListProps> = ({
             {/* Right side: Amount & Action Buttons */}
             <div className="flex md:flex-col items-center md:items-end justify-between md:justify-center border-t md:border-t-0 pt-3 md:pt-0 border-slate-100 dark:border-slate-800 shrink-0 gap-2">
               <div className="text-right">
-                <div className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                <div className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight">
                   {formatCurrency(tx.amount, currency)}
                 </div>
-                <div className="text-[10px] font-semibold text-rose-600 dark:text-rose-400">
+                <div className="text-[10px] font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400">
                   Paid Out
                 </div>
               </div>

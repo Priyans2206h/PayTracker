@@ -65,7 +65,7 @@ export const StatsCards: React.FC<StatsCardsProps> = ({
             <TrendingDown className="w-4 h-4 stroke-[2.5]" />
           </div>
         </div>
-        <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+        <div className="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
           {formatCurrency(totalThisMonth, currency)}
         </div>
         <div className="mt-2 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 font-medium">
@@ -90,7 +90,7 @@ export const StatsCards: React.FC<StatsCardsProps> = ({
             <Calendar className="w-4 h-4 stroke-[2.5]" />
           </div>
         </div>
-        <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+        <div className="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
           {formatCurrency(totalToday, currency)}
         </div>
         <div className="mt-2 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 font-medium">
@@ -112,7 +112,7 @@ export const StatsCards: React.FC<StatsCardsProps> = ({
             <Wallet className="w-4 h-4 stroke-[2.5]" />
           </div>
         </div>
-        <div className="text-2xl sm:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400 tracking-tight">
+        <div className="text-3xl sm:text-4xl font-black text-emerald-600 dark:text-emerald-400 tracking-tight">
           {formatCurrency(totalLiquidBalance, currency)}
         </div>
         <div className="mt-2 text-xs text-slate-500 dark:text-slate-400 font-medium">

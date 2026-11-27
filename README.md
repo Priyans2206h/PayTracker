@@ -52,12 +52,16 @@ A modern, privacy-first personal payment tracker and ledger built with React, Ty
 - Filter by Account, Payee, Category, Payment Mode, or Amount range.
 - Sort by Date (newest/oldest) or Amount (highest/lowest).
 
-### 7. 🔒 Privacy & Data Portability
+### 7. 🎨 Accessibility & Display Customization
+- **Font Size & Text Scaling (A- / A+)**: Built-in responsive font scaling controls to increase (`A+`) or decrease (`A-`) text size across all dashboards, tables, and dialogs.
+- **Enhanced Typography Hierarchy**: High-contrast payment figures, bold transaction amounts, and crisp status badges for optimal readability.
+- **Dark & Light Mode**: Seamless toggle between sleek Dark and clean Light modes with persistent preference storage.
+- **Multi-Currency Support**: Instant toggle between ₹ (INR), $ (USD), € (EUR), £ (GBP), and ¥ (JPY).
+
+### 8. 🔒 Privacy & Data Portability
 - **100% Private & Local-First**: All data is stored securely in your browser's local storage. No third-party servers track your sensitive financial records.
 - **Export to Excel (.xlsx / .csv)**: Download standard spreadsheet files compatible with Microsoft Excel, Apple Numbers, and Google Sheets, complete with UTF-8 BOM encoding.
 - **Export to PDF Statement**: Generate official payment statements with summary metrics, account breakdown, and tabular transaction records ready to save as PDF.
-- **Multi-Currency Support**: Instant toggle between ₹ (INR), $ (USD), € (EUR), £ (GBP), and ¥ (JPY).
-- **Dark Mode**: Seamless toggle between sleek Dark and clean Light modes.
 
 ---
 

@@ -150,7 +150,7 @@ export const ProjectsView: React.FC<ProjectsViewProps> = ({
             <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider block">
               Total Project Cost (Spend)
             </span>
-            <div className="text-2xl font-extrabold text-amber-600 dark:text-amber-400 mt-1">
+            <div className="text-2xl sm:text-3xl font-black text-amber-600 dark:text-amber-400 mt-1">
               {formatCurrency(totalProjectSpend, currency)}
             </div>
             <span className="text-[10px] text-slate-400">Across all recorded payments</span>
